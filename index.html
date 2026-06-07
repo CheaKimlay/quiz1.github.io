@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Chea KimLay" />
+    <title>Quizzzz</title>
+    <style>
+      * {
+        font-family: kantumruy Pro;
+        font-size: 17px;
+      }
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgb(205, 201, 202);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <fieldset
+      style="
+        height: auto;
+        width: width=auto;
+        border-width: 6px;
+        border-radius: 10px;
+      "
+    >
+      <h1 style="font-family: Khmer moul" align="center">
+        សូមស្វាគមន៏មកកាន់ប្រព័ន្ធ
+      </h1>
+      <form action="">
+        <label for="txtEmail">អុីមែលចូលប្រើប្រាស់</label><br />
+        <input
+          type="email"
+          id="txtEmail"
+          name="userEmail"
+          required
+          style="width: 30vw"
+          placeholder="pablo@gmail.com"
+        /><br />
+        <br />
+
+        <label for="txtpwd">ពាក្រសម្ងាត់ចូលប្រើប្រាស់</label><br />
+        <input
+          style="width: 30vw"
+          type="password"
+          id="txtpwd"
+          name="userpwd"
+          minlength="8"
+          maxlength="12"
+          required
+          placeholder="@Blah123"
+        />
+        <p align="center">បង្គុំជាមួយ</p>
+
+        <div style="text-align: center">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-google"></i>
+          <i class="fa-brands fa-apple"></i>
+        </div>
+        <p align="center"><button type="submit">ចូលគណនី</button></p>
+      </form>
+      <p align="center"><a href="">ត្រូវការជំនួស?</a></p>
+    </fieldset>
+  </body>
+</html>
